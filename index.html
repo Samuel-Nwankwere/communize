@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CommuniZe — Community, Organised</title>
+  <meta name="description" content="CommuniZe helps associations, cooperatives and clubs manage members, dues, payments and bank accounts in one place.">
+  <link rel="icon" type="image/svg+xml" href="assets/communize-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ───────── Header ───────── -->
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a href="#top" class="brand" aria-label="CommuniZe home">
+        <img src="assets/1-meeting-table-wordmark.svg" alt="CommuniZe" width="147" height="40">
+      </a>
+      <nav class="nav" id="siteNav" aria-label="Main">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#members">For members</a>
+        <a href="#faq">FAQ</a>
+        <span class="nav-actions">
+          <a href="#" class="btn btn-ghost" data-app="login.html">Log in</a>
+          <a href="#" class="btn btn-primary" data-app="create-assoc.html">Get started</a>
+        </span>
+      </nav>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ───────── Hero ───────── -->
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Association management</p>
+          <h1>Community, <span class="accent">Organised.</span></h1>
+          <p class="lead">Run your association's members, dues and money in one place. No more spreadsheets, no more chasing payments in group chats.</p>
+          <div class="hero-ctas">
+            <a href="#" class="btn btn-primary btn-lg" data-app="signup.html">Create your association</a>
+            <a href="#" class="btn btn-outline btn-lg" data-app="findAssociation.html">Join an association</a>
+          </div>
+          <ul class="hero-points">
+            <li>Members, roles and permissions</li>
+            <li>Dues schedules and payment approval</li>
+            <li>Bank accounts with a full ledger</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="orbit">
+            <span class="seat s1"></span><span class="seat s2"></span><span class="seat s3"></span>
+            <span class="seat s4"></span><span class="seat s5"></span><span class="seat s6"></span>
+            <span class="seat s7"></span>
+            <img src="assets/auth-hero-1.jpg" alt="" class="hero-photo" width="1500" height="1000">
+          </div>
+
+          <!-- Illustrative card: sample figures only -->
+          <div class="float-card card-schedule">
+            <div class="fc-head">
+              <span class="fc-title">Monthly Dues · Nov</span>
+              <span class="pill pill-green">Active</span>
+            </div>
+            <div class="fc-amount">₦5,000 <small>per member</small></div>
+            <div class="bar"><span style="width:72%"></span></div>
+            <div class="fc-meta"><span>36 of 50 paid</span><span>72%</span></div>
+          </div>
+
+          <div class="float-card card-payment">
+            <span class="fc-icon">✓</span>
+            <div>
+              <div class="fc-strong">Payment approved</div>
+              <div class="fc-sub">Bank transfer · ₦5,000</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── Built for ───────── -->
+    <section class="built-for" aria-label="Who it's for">
+      <div class="wrap">
+        <p>Built for groups that collect and manage money together</p>
+        <ul class="chips">
+          <li>Cooperatives</li>
+          <li>Alumni associations</li>
+          <li>Residents' associations</li>
+          <li>Professional bodies</li>
+          <li>Faith groups</li>
+          <li>Clubs &amp; societies</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ───────── Problem ───────── -->
+    <section class="section problem">
+      <div class="wrap two-col">
+        <div>
+          <p class="eyebrow">The old way</p>
+          <h2>Dues in a spreadsheet. Receipts in a group chat. Nobody sure who has paid.</h2>
+        </div>
+        <div class="compare">
+          <div class="compare-col before">
+            <h3>Without CommuniZe</h3>
+            <ul>
+              <li>Screenshots of transfers lost in WhatsApp</li>
+              <li>One person's spreadsheet is the only record</li>
+              <li>Awkward reminders to members who owe</li>
+              <li>No clear view of what's in the bank</li>
+            </ul>
+          </div>
+          <div class="compare-col after">
+            <h3>With CommuniZe</h3>
+            <ul>
+              <li>Members upload evidence; managers approve it</li>
+              <li>Every payment is recorded against a schedule</li>
+              <li>Overdue and unpaid members listed for you</li>
+              <li>Each bank account has its own ledger</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── Features ───────── -->
+    <section class="section features" id="features">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Features</p>
+          <h2>Everything your executives need to run the association</h2>
+          <p class="sub">From the first member you add to the last naira you disburse.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature">
+            <div class="f-icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 14.2c3 .2 5.5 2.3 5.5 5.3"/></svg></div>
+            <h3>Members</h3>
+            <p>Add members one by one or upload a CSV. Approve join requests, track membership status and see each member's payment history.</p>
+          </article>
+          <article class="feature">
+            <div class="f-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+            <h3>Dues schedules</h3>
+            <p>Set up recurring dues or one-off levies, choose who owes, and follow progress for every schedule as payments come in.</p>
+          </article>
+          <article class="feature">
+            <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg></div>
+            <h3>Payments &amp; approval</h3>
+            <p>Members pay by transfer and upload evidence. Managers approve or reject with a reason, or record cash payments directly.</p>
+          </article>
+          <article class="feature">
+            <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M3 10l9-6 9 6"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg></div>
+            <h3>Bank accounts</h3>
+            <p>Link your association's accounts, choose which account each schedule pays into, and see a running ledger of money in and out.</p>
+          </article>
+          <article class="feature">
+            <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 8a4.3 4.3 0 0 1 7.5 2.8C19.5 16.4 12 21 12 21z"/></svg></div>
+            <h3>Contributions &amp; pledges</h3>
+            <p>Take voluntary contributions for projects and events, record pledges, and track what has been paid against each one.</p>
+          </article>
+          <article class="feature">
+            <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+            <h3>Disbursements &amp; reports</h3>
+            <p>Record money going out, see overdue and unpaid members at a glance, and export lists to CSV for your meetings.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── How it works ───────── -->
+    <section class="section how" id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2>Up and running in an afternoon</h2>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num">1</span>
+            <h3>Create your association</h3>
+            <p>Sign up, add your association's details and link the bank account members pay into.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">2</span>
+            <h3>Add members and set dues</h3>
+            <p>Invite members or upload a list, then create the schedules they owe: monthly dues, levies, event fees.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">3</span>
+            <h3>Collect and confirm</h3>
+            <p>Members see what they owe and pay. You approve each payment, and the books update themselves.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ───────── For members ───────── -->
+    <section class="section members" id="members">
+      <div class="wrap two-col align-center">
+        <div class="member-visual" aria-hidden="true">
+          <!-- Illustrative member view: sample figures only -->
+          <div class="phone">
+            <div class="phone-bar"></div>
+            <div class="m-head">
+              <img src="assets/communize-mark.svg" alt="" width="28" height="28">
+              <span>My Payments</span>
+            </div>
+            <div class="m-card m-due">
+              <span class="m-label">Outstanding</span>
+              <span class="m-big">₦10,000</span>
+              <span class="m-btn">Make Payment</span>
+            </div>
+            <div class="m-row"><span>Monthly Dues · Oct</span><span class="pill pill-green">Paid</span></div>
+            <div class="m-row"><span>Monthly Dues · Nov</span><span class="pill pill-amber">Pending review</span></div>
+            <div class="m-row"><span>Building Levy</span><span class="pill pill-grey">Unpaid</span></div>
+          </div>
+        </div>
+        <div>
+          <p class="eyebrow">For members</p>
+          <h2>Members always know where they stand</h2>
+          <p class="sub">Every member gets their own view. No more asking the treasurer, "Have I paid?"</p>
+          <ul class="ticks">
+            <li><strong>See what you owe</strong> across every schedule, month by month.</li>
+            <li><strong>Pay by transfer</strong> to the right account, shown on each schedule.</li>
+            <li><strong>Upload your evidence</strong> and follow it until it's approved.</li>
+            <li><strong>Keep a full history</strong> of everything you've paid and pledged.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── Control ───────── -->
+    <section class="section control">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Accountability</p>
+          <h2>The right people see the right things</h2>
+        </div>
+        <div class="control-grid">
+          <div class="control-item">
+            <h3>Roles &amp; permissions</h3>
+            <p>Give your president, treasurer and secretary exactly the access they need, and nothing more.</p>
+          </div>
+          <div class="control-item">
+            <h3>Approval on every payment</h3>
+            <p>Transfers count only once a manager has checked and approved the evidence.</p>
+          </div>
+          <div class="control-item">
+            <h3>Activity log</h3>
+            <p>See who changed what and when, so handovers between executives are painless.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── FAQ ───────── -->
+    <section class="section faq" id="faq">
+      <div class="wrap narrow">
+        <div class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2>Questions, answered</h2>
+        </div>
+        <details>
+          <summary>Does CommuniZe hold our association's money?</summary>
+          <p>No. Members pay straight into your association's own bank account. CommuniZe keeps the record: who paid, how much, for what, and into which account.</p>
+        </details>
+        <details>
+          <summary>Can members pay in cash?</summary>
+          <p>Yes. A manager can record a cash payment for any member, and it shows in the member's history like any other payment. A schedule with no bank account is cash only.</p>
+        </details>
+        <details>
+          <summary>Can someone belong to more than one association?</summary>
+          <p>Yes. One account can join several associations and switch between them after logging in.</p>
+        </details>
+        <details>
+          <summary>How do members join?</summary>
+          <p>A manager can add them directly or upload a CSV. Members can also find your association and send a request to join, which a manager approves.</p>
+        </details>
+        <details>
+          <summary>Who can approve payments?</summary>
+          <p>Anyone whose role includes that permission. You decide which roles can view, record and approve payments.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ───────── CTA ───────── -->
+    <section class="cta">
+      <div class="wrap cta-inner">
+        <img src="assets/communize-mark.svg" alt="" width="64" height="64" class="cta-mark">
+        <h2>Bring your community to the table</h2>
+        <p>Set up your association today and collect your next dues the easy way.</p>
+        <div class="hero-ctas center">
+          <a href="#" class="btn btn-amber btn-lg" data-app="signup.html">Get started</a>
+          <a href="#" class="btn btn-light btn-lg" data-app="login.html">Log in</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ───────── Footer ───────── -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img src="assets/1-meeting-table-wordmark-dark.svg" alt="CommuniZe" width="147" height="40">
+        <p>Community, Organised.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#members">For members</a>
+        <a href="#faq">FAQ</a>
+        <a href="#" data-app="login.html">Log in</a>
+      </nav>
+      <p class="copyright">© <span id="year"></span> CommuniZe</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

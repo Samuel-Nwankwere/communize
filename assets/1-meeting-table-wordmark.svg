@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 120" role="img" aria-label="CommuniZe">
+  <!-- Round table seen from above: the association in the middle, members around it, forming a C -->
+  <g fill="#0F6B4F">
+    <circle cx="80.5" cy="95.51" r="10.5"/>
+    <circle cx="52.88" cy="100.38" r="10.5"/>
+    <circle cx="28.59" cy="86.35" r="10.5"/>
+    <circle cx="19" cy="60" r="10.5"/>
+    <circle cx="28.59" cy="33.65" r="10.5"/>
+    <circle cx="52.88" cy="19.62" r="10.5"/>
+    <circle cx="80.5" cy="24.49" r="10.5"/>
+  </g>
+  <rect x="45" y="45" width="30" height="30" rx="9" fill="#E8A317"/>
+  <text x="128" y="76" font-family="Poppins, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="600" fill="#0F2A22" letter-spacing="-0.5">Communi<tspan fill="#E8A317">Z</tspan>e</text>
+</svg>
