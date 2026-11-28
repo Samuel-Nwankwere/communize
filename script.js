@@ -1,11 +1,46 @@
-// CommuniZe landing page: app links, mobile menu, header shadow, scroll reveal.
+// CommuniZe marketing site: app links, footer contact, screenshots, mobile menu, header shadow, scroll reveal.
 (function () {
   // Where the web app lives. Change this one value when the app's live address is known.
   // 127.0.0.1:5500 is the local dev address (the dev API's CORS only allows that origin).
   var APP_URL = 'https://communize-web.vercel.app';
 
+  // Footer contact details. Leave empty until confirmed: the footer column stays hidden
+  // until at least one is set, so no placeholder or dead link is ever published.
+  var SUPPORT_EMAIL = '';
+  var SOCIAL_LINKS = [
+    // { label: 'Instagram', url: 'https://instagram.com/...' },
+  ];
+
   document.querySelectorAll('[data-app]').forEach(function (a) {
     a.href = APP_URL.replace(/\/$/, '') + '/' + a.getAttribute('data-app');
+  });
+
+  var contact = document.getElementById('footerContact');
+  if (contact && (SUPPORT_EMAIL || SOCIAL_LINKS.length)) {
+    if (SUPPORT_EMAIL) {
+      var mail = document.getElementById('supportEmail');
+      mail.href = 'mailto:' + SUPPORT_EMAIL;
+      mail.textContent = SUPPORT_EMAIL;
+      mail.hidden = false;
+    }
+    if (SOCIAL_LINKS.length) {
+      var socials = document.getElementById('socialLinks');
+      SOCIAL_LINKS.forEach(function (s) {
+        var a = document.createElement('a');
+        a.href = s.url; a.textContent = s.label; a.rel = 'noopener'; a.target = '_blank';
+        socials.appendChild(a);
+      });
+      socials.hidden = false;
+    }
+    contact.hidden = false;
+  }
+
+  // Product screenshots: until a real screenshot exists in assets/screens/,
+  // show a labelled placeholder frame instead of a broken image.
+  document.querySelectorAll('.shot img').forEach(function (img) {
+    function pending() { img.closest('.shot').classList.add('is-pending'); }
+    if (img.complete && !img.naturalWidth) pending();
+    else img.addEventListener('error', pending);
   });
 
   var year = document.getElementById('year');
@@ -38,7 +73,7 @@
   // Fade sections in as they scroll into view
   if ('IntersectionObserver' in window) {
     var targets = document.querySelectorAll(
-      '.section-head, .feature, .step, .control-item, .compare-col, .faq details, .member-visual, .members .two-col > div:last-child, .problem h2'
+      '.section-head, .feature, .feature-row, .step, .control-item, .problem-list li, .faq details, .member-visual, .members .two-col > div:last-child, .problem h2, .serve-item, .start-card'
     );
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
